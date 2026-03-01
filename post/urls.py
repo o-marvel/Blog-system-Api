@@ -6,9 +6,16 @@ from .views import (
     CategoryListView,
     UserCreateView,
     UserListView,
+    LoginView,
+    RegisterUserView,
+    
 )
 
 urlpatterns = [
+
+      # Auth
+    path("login/", LoginView.as_view(), name="login"),
+    path("register/", RegisterUserView.as_view(), name="register"),
 
     # Users
     path("users/", UserListView.as_view()),
